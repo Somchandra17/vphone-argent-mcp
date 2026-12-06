@@ -16,10 +16,11 @@ Installed:
 
 Next:
   1. vphone-launchpad-cli status          # machine must be running
-  2. HOME=\$USER BRIDGE_LIVE=1 $bindir/argent-vphone-bridge \\
+  2. BRIDGE_LIVE=1 $bindir/argent-vphone-bridge \\
        --machine <name> --native-devtools --install-shim --restart-server &
   3. argent providers check               # expect: conformant
   4. argent run list-devices              # expect: ext:vphone-<machine>:<uuid>
 
 Drop BRIDGE_LIVE=1 for a dry run that only logs the input it would send.
+Use --argent-home if your provider directory is not ~/.argent.
 EOF

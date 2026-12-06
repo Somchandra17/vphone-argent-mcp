@@ -98,7 +98,7 @@ vphone-launchpad-cli status                     # is the machine up?
 vphone-launchpad-cli vm list                    # udid + controlSocket
 
 # full capability set
-HOME="$HOME" BRIDGE_LIVE=1 argent-vphone-bridge \
+BRIDGE_LIVE=1 argent-vphone-bridge \
   --machine myphone --native-devtools --install-shim --restart-server &
 
 argent providers check                          # must say: conformant
