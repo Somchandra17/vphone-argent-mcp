@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Nobody should commit a provider descriptor or a shim config: both are
+# machine-local and name real devices.
+providers/
+shim-config.json
+*.sock
+
+# Screenshots of a real app can carry live OTPs, tokens and personal data.
+*.png
+*.jpg
+*.jpeg
